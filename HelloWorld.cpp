@@ -12,6 +12,7 @@ int MassiveSum(std::vector <int> massive) {
 
 int main() 
 {
+	std::cout << "Hello Programmers!";
 	int massive_length;
 	std::vector <int> massive;
 	std::cout << "Input massive length: ";
